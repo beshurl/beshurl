@@ -8,7 +8,7 @@ web
 
 ## Product Purpose
 
-GitHub profile README for Jeong Jun Yong (정준용), username beshurl. Show major projects, personal responsibilities, and real troubleshooting without photos. The latest redesign request prioritizes a polished, scannable profile based on good GitHub examples. Preserve visible native mobile experience and the removal of the library/service and AI-system supplemental sections.
+GitHub profile README for Jeong Jun Yong (정준용), username beshurl. Show major projects, personal responsibilities, and real troubleshooting without photos. The latest redesign request prioritizes a polished, scannable profile based on good GitHub examples.
 
 ## Users
 
@@ -16,11 +16,11 @@ Visitors reviewing the developer's work, collaborators, and prospective employer
 
 ## Positioning
 
-Full-stack development across web frontend, Android/Kotlin/Compose and iOS/Swift/SwiftUI native prototypes, Java/Spring API integration, and Unity/C# 3D interaction. Ground personal ownership in author-attributed commits and project responsibility records.
+AI services, web and backend engineering, and deployment automation, with Unity client/server work as a complementary example. Ground personal ownership in author-attributed commits and project responsibility records.
 
 ## Capabilities and Constraints
 
-Use native GitHub Markdown, two-column project summaries, and disclosure elements. No screenshots, project-cover illustrations, decorative hero, or external statistics widgets. Focus the project list on SallaeMallae, BoneToBe, DotShelf, GateStamp (native mobile), and Sequence. GateStamp is explicitly a prototype, not an app-store release claim. Keep concise contributions visible and complete engineering records expandable. The owner prefers the earlier icon badges for the technology stack; reuse them in labeled groups with Android and iOS coverage while preserving the compact project layout.
+Use native GitHub Markdown, a two-column project index, and a disclosure for each engineering example. Link to public sources where available. Summarize the owner’s work on private team projects without linking to internal resources.
 
 ## Evidence on Hand
 

@@ -1,5 +1,7 @@
 # Design: beshurl GitHub profile
 
+The current profile uses the project selection and compact technology table in README.md. The notes below document the earlier September 2026 layout.
+
 ## Overview
 
 A compact, GitHub-native engineering portfolio centered on individual contributions. The user rejected a long, cluttered profile and requested the clarity of well-made developer profiles. Project summaries lead; detailed responsibility and troubleshooting records remain one disclosure away.

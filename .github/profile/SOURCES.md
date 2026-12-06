@@ -1,5 +1,14 @@
 # Profile evidence
 
+## December 2026 project selection
+
+- Operations agent: the public [input validation run](https://github.com/beshurl/skala-ai-mini-project/blob/main/artifacts/input_validation_verification.json) reports five rejected requests. The [investigation evaluation](https://github.com/beshurl/skala-ai-mini-project/blob/main/artifacts/investigation_evaluation.json) uses synthetic cases.
+- Traffic-law assistant: the [repository](https://github.com/beshurl/traffic-lawyer-llm) documents data preparation and fine-tuning. The owner’s project record describes retrieval as team work.
+- SKALOUNGE and Portune: the descriptions and measurements come from the owner’s project records. The profile provides no internal repository or deployment URLs.
+- SallaeMallae and DotShelf: benchmark and integration figures come from the owner’s project records. Links beside the implementation notes document specific code changes.
+
+## September 2026 archive
+
 Updated 2026-09-10. The owner requested a photo-free profile centered on major projects, personal contributions, and troubleshooting. Screenshots and minor-project listings were removed. The latest follow-up adds visible Android/iOS experience through GateStamp, not a nested exploration footnote. The technology inventory remains collapsed to preserve the earlier request for fuller stack coverage.
 
 ## Evidence standard
